@@ -1,0 +1,8 @@
+{
+  "name": "csvmaster",
+  "slug": "csvmaster",
+  "description": "CSV viewer, filter, sort, merge, dedupe, stats, and pivot operations as an MCP server.",
+  "category": "Data",
+  "tags": ["csv", "data", "etl", "spreadsheet"],
+  "pricing": "$9/month"
+}
